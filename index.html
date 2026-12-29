@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Ridgeline</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Free hiking maps, route planning and GPS navigation.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ridgeline">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/logo-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="preload" href="data/seed.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..750&display=swap" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/led.css">
+<script defer crossorigin src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<div id="splash" aria-hidden="true"><svg viewBox="0 0 64 64" width="120" height="120" fill="none" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"><path class="s1" pathLength="1" d="M9 47 21 29l6 8" stroke="#fff"/><path class="s2" pathLength="1" d="M27 37 38 19" stroke="#FF1F2D"/><path class="s3" pathLength="1" d="M38 19 55 47" stroke="#fff"/><circle cx="38" cy="19" r="6" fill="#FF1F2D"/></svg></div>
+<nav id="nav" aria-label="Ridgeline"></nav>
+<main id="stage">
+  <div id="map"></div>
+  <div id="maptools"></div>
+  <div id="mapbar"></div>
+  <div id="hud" hidden></div>
+</main>
+<section id="panel" aria-live="off">
+  <div id="grab" role="button" tabindex="0" aria-label="Panel"><i></i></div>
+  <div id="view" tabindex="-1"></div>
+</section>
+<dialog id="dlg"></dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="print"></div>
+</body>
+</html>
